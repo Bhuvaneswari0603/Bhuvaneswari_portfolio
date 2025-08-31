@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhuvaneswari S - Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #06b6d4;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { padding: 60px 20px; text-align: center; }
+    header h1 { font-size: 40px; margin-bottom: 10px; color: var(--accent); }
+    header p { font-size: 18px; color: var(--muted); }
+    nav { position: sticky; top: 0; background: var(--card); display: flex; justify-content: center; padding: 12px; }
+    nav a { color: var(--text); margin: 0 15px; text-decoration: none; font-weight: 500; }
+    nav a:hover { color: var(--accent); }
+    section { padding: 60px 20px; max-width: 900px; margin: auto; }
+    h2 { font-size: 28px; margin-bottom: 20px; color: var(--accent); text-align: center; }
+    .card { background: var(--card); padding: 20px; border-radius: 12px; margin-bottom: 20px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .skill { background: rgba(255,255,255,0.05); padding: 8px 14px; border-radius: 999px; font-size: 14px; color: var(--muted); }
+    .projects .card strong { color: var(--text); }
+    footer { text-align: center; padding: 30px 20px; background: var(--card); color: var(--muted); font-size: 14px; }
+    .contact a { color: var(--accent); text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bhuvaneswari S</h1>
+    <p>Software Developer • Java | Python | SQL | Web</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>I am a passionate and detail-oriented Software Developer with expertise in Java, Python, C, and SQL. 
+      I enjoy building real-world applications, problem-solving, and creating clean user-friendly designs. 
+      With experience in internships and projects, I am eager to contribute to impactful software solutions.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill">Java</span>
+      <span class="skill">Python</span>
+      <span class="skill">C</span>
+      <span class="skill">SQL</span>
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">Eclipse</span>
+      <span class="skill">Git & GitHub</span>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+      <strong>SQL Developer Intern — Pixio Technologies</strong> <br>
+      Jun 2023 – Jul 2023 <br>
+      <p>Created backend database for student records with joins, aggregations, subqueries, and normalization.</p>
+    </div>
+    <div class="card">
+      <strong>Java Developer Intern — Techno Hacks</strong> <br>
+      Jul 2023 – Aug 2023 <br>
+      <p>Developed games like Snake, Tic Tac Toe, and Quiz Game in Java.</p>
+    </div>
+    <div class="card">
+      <strong>Java Developer Intern — Octanet Services</strong> <br>
+      Jun 2024 – Aug 2024 <br>
+      <p>Built ATM Simulator with PIN verification, cash withdrawal, deposit, PIN change, and receipt generation.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <strong>Railway Obstacle Detection System</strong>
+        <p>Java desktop application for real-time detection with automated email alerts for safety notifications.</p>
+      </div>
+      <div class="card">
+        <strong>Temperature Converter App</strong>
+        <p>Android app (Java) that converts between Celsius, Fahrenheit, and Kelvin.</p>
+      </div>
+      <div class="card">
+        <strong>Responsive Web Clones</strong>
+        <p>Created clones of Facebook login, BMW login, and a To-Do List website using HTML & CSS.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <strong>B.E. Computer Science & Engineering</strong><br>
+      Loyola Institute of Technology (2021–2025)<br>
+      CGPA: 9.1
+    </div>
+    <div class="card">
+      <strong>HSC</strong><br>
+      The Madras Seva Sadan Higher Secondary School (2020–2021)<br>
+      Percentage: 84%
+    </div>
+    <div class="card">
+      <strong>SSLC</strong><br>
+      The Madras Seva Sadan Higher Secondary School (2018–2019)<br>
+      Percentage: 81%
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card contact">
+      <p>📧 Email: <a href="mailto:bhuvaneswari934@gmail.com">bhuvaneswari934@gmail.com</a></p>
+      <p>📱 Phone: +91 97908 21735</p>
+      <p>🔗 LinkedIn: <a href="https://linkedin.com/in/bhuvaneswari-s-7601a4254">linkedin.com/in/bhuvaneswari-s-7601a4254</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Bhuvaneswari S — Portfolio Website
+  </footer>
+
+</body>
+</html>
